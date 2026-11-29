@@ -1,6 +1,6 @@
 # Characterizing the Ecowitt WH52 Soil Sensor
 
-Andreas Braunlich
+Verstreubulator
 September 2026, revised October 2026
 
 ## Purpose

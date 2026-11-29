@@ -12,7 +12,7 @@ Run it from the repository root:
 
 It prints one line per claim and exits non-zero if any fails.
 
-Copyright (C) 2026 Andreas Braunlich
+Copyright (C) 2026 Verstreubulator
 Licensed under the GNU General Public License, version 2 or later.
 """
 

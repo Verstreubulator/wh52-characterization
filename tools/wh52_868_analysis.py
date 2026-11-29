@@ -16,7 +16,7 @@ sum byte only, never on bytes 11, 14 or 21; see errata.md for why. "Distinct" me
 unique (device, time, payload), because rtl_433 reports the same burst more than once.
 All times in the files are UTC, as vgabor99's receiver recorded them.
 
-Copyright (C) 2026 Andreas Braunlich
+Copyright (C) 2026 Verstreubulator
 Licensed under the GNU General Public License, version 2 or later.
 """
 import collections, datetime as DT, json, os, statistics as S, sys

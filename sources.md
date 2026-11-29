@@ -109,7 +109,7 @@ with the three data files kept in
 [data/vgabor99-868-20261011/](data/vgabor99-868-20261011/). Permission to include
 them was given in the same thread on October 17, 2026.
 
-Braunlich, A. *Change [Fineoffset-WH52] Add moisture_raw and ec_range fields*.
+Verstreubulator. *Change [Fineoffset-WH52] Add moisture_raw and ec_range fields*.
 `merbanan/rtl_433` pull request 3710, opened September 22, 2026, with tests in `merbanan/rtl_433_tests`
 pull request 527. A second commit on October 17, 2026 corrected its byte comments
 after vgabor99's data. Both are open at the time of writing.
