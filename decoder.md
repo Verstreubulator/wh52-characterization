@@ -117,8 +117,11 @@ described in [errata.md](errata.md).
 
 ## Capturing frames yourself
 
-No patched binary or forked decoder is needed. A flex decoder specification
-recovers the whole payload from a stock rtl_433:
+Since [rtl_433#3710](https://github.com/merbanan/rtl_433/pull/3710) was merged on November 28, 2026, the standard `Fineoffset-WH52`
+decoder reports `moisture_raw` and `ec_range` itself. That is in rtl_433 built from
+the master branch; the latest tagged release, 25.12, predates it. The flex decoder
+specification below is how every frame in this work was captured. It still recovers
+the whole payload from any rtl_433, including the bytes no decoder interprets yet:
 
 ```
 rtl_433 -f 915M -X 'n=wh52raw,m=FSK_PCM,s=58,l=58,r=5000,preamble=aa2dd4'
@@ -139,7 +142,8 @@ rtl_433 with `-r`, and every one of them is listed with its expected decode.
 
 If you are running rtl_433 as a Home Assistant add-on, the same specification can
 be added to `rtl_433.conf.template` as a `decoder` line. It is additive and does
-not affect existing decoding.
+not affect existing decoding. The add-on's next version is built from master, so
+it already reports the two new fields without it.
 
 ## Reproducing the conductivity conditions
 
@@ -169,11 +173,11 @@ buffer, **identify and fetch in one operation** — see [errata.md](errata.md).
 
 ## The proper fix
 
-This is a workaround. The correct solution is for the raw moisture value and the
+This was a workaround. The correct solution was for the raw moisture value and the
 range indicator to be emitted by the production decoder, so that nobody needs a
 flex decoder to read them. That change belongs in `fineoffset_wh52.c` upstream and
-is now **submitted**, 2026-09-22, as [rtl_433#3710](https://github.com/merbanan/rtl_433/pull/3710)
+was submitted on September 22, 2026 as [rtl_433#3710](https://github.com/merbanan/rtl_433/pull/3710)
 (the decoder) with paired tests [rtl_433_tests#527](https://github.com/merbanan/rtl_433_tests/pull/527).
 On October 17, 2026 a second commit corrected its byte comments after vgabor99's
 868 MHz data, including the raw moisture caveat above; the decoder's output did not
-change. Both are still open. Once they merge, this section becomes historical.
+change. Both were merged on November 28, 2026, and this section is now historical.

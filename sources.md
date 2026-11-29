@@ -112,7 +112,9 @@ them was given in the same thread on October 17, 2026.
 Verstreubulator. *Change [Fineoffset-WH52] Add moisture_raw and ec_range fields*.
 `merbanan/rtl_433` pull request 3710, opened September 22, 2026, with tests in `merbanan/rtl_433_tests`
 pull request 527. A second commit on October 17, 2026 corrected its byte comments
-after vgabor99's data. Both are open at the time of writing.
+after vgabor99's data. Both were merged on November 28, 2026.
+https://github.com/merbanan/rtl_433/pull/3710
+https://github.com/merbanan/rtl_433_tests/pull/527
 
 pbkhrv. *rtl_433 Home Assistant add-ons*.
 https://github.com/pbkhrv/rtl_433-hass-addons
